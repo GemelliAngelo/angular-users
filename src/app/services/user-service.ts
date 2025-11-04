@@ -27,4 +27,8 @@ export class UserService {
     { firstName: 'Henry', lastName: 'Martin', age: 35 },
     { firstName: 'Evelyn', lastName: 'Lee', age: 22 },
   ];
+
+  getAllUsers(): User[] {
+    return this.users;
+  }
 }

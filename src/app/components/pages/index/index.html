@@ -1,0 +1,7 @@
+<div class="wrapper">
+  <div class="row row-cols-4">
+    @for (user of users; track $index) {
+    <app-user-card [user]="user"></app-user-card>
+    }
+  </div>
+</div>
